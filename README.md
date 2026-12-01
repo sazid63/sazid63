@@ -102,17 +102,19 @@ A learning-focused project documenting the process of building a small network i
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=sazid63&bg_color=0D1117&color=9CA3AF&line=58A6FF&point=E6EDF3&area=true&area_color=1F6FEB&title_color=E6EDF3&hide_border=true&custom_title=Contribution%20activity" width="100%" alt="GitHub contribution activity graph" />
-
-<img src="https://github-readme-stats.vercel.app/api?username=sazid63&show_icons=true&hide_rank=true&bg_color=0D1117&title_color=E6EDF3&text_color=9CA3AF&icon_color=58A6FF&border_color=30363D" width="49%" alt="GitHub statistics" />
+<img src="https://github-stats-extended.vercel.app/api?username=sazid63&show_icons=true&hide_rank=true&bg_color=0D1117&title_color=E6EDF3&text_color=9CA3AF&icon_color=58A6FF&border_color=30363D" width="49%" alt="GitHub statistics: commits, stars, pull requests and issues" />
 <img src="https://streak-stats.demolab.com?user=sazid63&background=0D1117&border=30363D&stroke=30363D&ring=58A6FF&fire=58A6FF&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=58A6FF&sideLabels=9CA3AF&dates=9CA3AF" width="49%" alt="GitHub contribution streak" />
+
+<br/><br/>
+
+<img src="https://ghchart.rshah.org/58A6FF/sazid63" width="100%" alt="GitHub contribution calendar heatmap" />
 
 <br/><br/>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sazid63/sazid63/output/github-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sazid63/sazid63/output/github-snake.svg" />
-  <img src="https://raw.githubusercontent.com/sazid63/sazid63/output/github-snake-dark.svg" width="100%" alt="Animated contribution calendar" />
+  <img src="https://raw.githubusercontent.com/sazid63/sazid63/output/github-snake-dark.svg" width="100%" alt="Animated snake moving through the GitHub contribution calendar" />
 </picture>
 
 </div>
