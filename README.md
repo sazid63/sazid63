@@ -1,117 +1,135 @@
 <div align="center">
 
-<img src="./assets/header.svg" width="100%" alt="Sajid Hossain: security tooling, OSINT and AI-assisted automation" />
+<img src="./assets/header.svg" width="100%" alt="Sajid Hossain — practical security tooling, OSINT and automation" />
 
 <br/>
 
 <a href="https://sazid63.netlify.app">Portfolio</a> &nbsp;·&nbsp;
-<a href="https://medium.com/@sajidhossain04">Medium</a> &nbsp;·&nbsp;
 <a href="https://www.linkedin.com/in/sajid-hossain-386149236/">LinkedIn</a> &nbsp;·&nbsp;
+<a href="https://medium.com/@sajidhossain04">Medium</a> &nbsp;·&nbsp;
 <a href="https://huggingface.co/sazid63">Hugging Face</a>
 
 </div>
 
 ## About
 
-Based in Dhaka and affiliated with Bangladesh University of Engineering & Technology (BUET), Sajid builds software where security, AI and automation meet. The work is mostly practical tooling: making security workflows usable on Windows, keeping OSINT and monitoring local-first, and putting guardrails around AI-assisted development.
+I build practical software at the intersection of **cybersecurity, OSINT, AI and automation**. I’m especially interested in local-first tools, safer AI-assisted development, and making technical workflows easier to use.
 
-Sajid also writes about AI and the internet on Medium, with stories published in *Towards AI*.
+I also write about AI, security and the changing internet. Some of my writing has been published in *Towards AI*.
 
-<img src="./assets/terminal.svg" width="100%" alt="Terminal showing whoami output and recent projects" />
+<img src="./assets/terminal.svg" width="100%" alt="Animated terminal showing a short introduction and selected public projects" />
 
-## Selected work
+## Selected projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-**[KaliDesk](https://github.com/sazid63/KaliDesk)**<br/>
-A Kali-style security workbench for Windows. Runs real Linux tools (nmap, sqlmap, hashcat, foremost) inside a private WSL2 distribution, with a desktop GUI, on-demand tool installs and an optional AI assistant.
+**[KaliDesk](https://github.com/sazid63/KaliDesk)**
 
-<sub>`Python` `WSL2` `Desktop`</sub>
+A Windows security workbench that brings selected Linux security tools into an isolated WSL2 environment with a desktop interface.
 
-</td>
-<td width="50%" valign="top">
-
-**[OSINT-Workstation](https://github.com/sazid63/OSINT-Workstation)**<br/>
-A local-first, open-source OSINT environment for Windows 11. Native SearXNG and SpiderFoot services, parallel collectors, and a graph and report pipeline.
-
-<sub>`Python` `SearXNG` `SpiderFoot`</sub>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-**[ArchPilot](https://github.com/sazid63/ArchPilot)**<br/>
-A Windows desktop app that turns a building idea into an editable FreeCAD 3D model, real quantities and a costed bill of quantities.
-
-<sub>`Python` `FreeCAD` `Desktop`</sub>
+<sub>Python · WSL2 · Desktop tooling</sub>
 
 </td>
 <td width="50%" valign="top">
 
-**[Opencode-Shield](https://github.com/sazid63/Opencode-Shield)**<br/>
-A curated OpenCode environment for security work: MCP servers, guardrail plugins and review skills, each with per-item attribution.
+**[OSINT-Workstation](https://github.com/sazid63/OSINT-Workstation)**
 
-<sub>`TypeScript` `MCP` `AI tooling`</sub>
+A local-first OSINT environment for Windows, combining search, collection and investigation workflows.
+
+<sub>Python · SearXNG · SpiderFoot</sub>
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-**[Symcalc](https://github.com/sazid63/Symcalc)**<br/>
-A university-level calculus solver with interactive graphs. 21 operations, including derivatives, integrals, ODEs, Fourier and Laplace transforms.
+**[Symcalc](https://github.com/sazid63/Symcalc)**
 
-<sub>`Python` `SymPy` `Flask`</sub>
+A university-level calculus tool with symbolic operations and interactive graphs.
+
+<sub>Python · SymPy · Flask</sub>
 
 </td>
 <td width="50%" valign="top">
 
-**[Copiale-Translator](https://github.com/sazid63/Copiale-Translator)**<br/>
-Encodes and decodes the 18th-century Copiale cipher. Dependency-free Python with a CLI.
+**[Copiale-Translator](https://github.com/sazid63/Copiale-Translator)**
 
-<sub>`Python` `Cryptography` `CLI`</sub>
+A small, dependency-free Python tool for encoding and decoding the historical Copiale cipher.
+
+<sub>Python · Cryptography · CLI</sub>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**[HandOfGOD](https://github.com/sazid63/HandOfGOD)**
+
+A short pixel-art game with hand-drawn visuals, animation and a playable web version.
+
+<sub>Game development · Pixel art</sub>
+
+<br/>
+<a href="https://handofgod.vercel.app/">Play the game ↗</a>
+
+</td>
+<td width="50%" valign="top">
+
+**[NIDS-Mini](https://github.com/sazid63/NIDS-Mini-Create-Your-Own-AI)**
+
+A learning-focused project documenting the process of building a small network intrusion detection model.
+
+<sub>Python · Machine learning · Security</sub>
 
 </td>
 </tr>
 </table>
 
-Also: [NIDS-Mini](https://github.com/sazid63/NIDS-Mini-Create-Your-Own-AI), a beginner's walkthrough of building a network intrusion detection model · [GridBot](https://github.com/sazid63/GridBot), a grid trading bot for bull and bear markets · [HandOfGOD](https://github.com/sazid63/HandOfGOD), a browser game.
+## What I work with
 
-## Activity
+<p>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+<img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux" />
+<img src="https://img.shields.io/badge/WSL2-4D4D4D?style=flat-square&logo=windows-terminal&logoColor=white" alt="WSL2" />
+<img src="https://img.shields.io/badge/MCP-555555?style=flat-square&logo=protocols.io&logoColor=white" alt="Model Context Protocol" />
+</p>
+
+## GitHub activity
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=sazid63&bg_color=0D1117&color=8B949E&line=58A6FF&point=E6EDF3&area=true&area_color=58A6FF&title_color=E6EDF3&hide_border=true&custom_title=Contributions%2C%20last%2031%20days&radius=6" width="100%" alt="Contribution graph for the last 31 days" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=sazid63&bg_color=0D1117&color=9CA3AF&line=58A6FF&point=E6EDF3&area=true&area_color=1F6FEB&title_color=E6EDF3&hide_border=true&custom_title=Contribution%20activity" width="100%" alt="GitHub contribution activity graph" />
 
-<img src="https://streak-stats.demolab.com?user=sazid63&background=0D1117&border=30363D&stroke=30363D&ring=58A6FF&fire=58A6FF&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=58A6FF&sideLabels=8B949E&dates=8B949E" width="49%" alt="Contribution streak" />
-<img src="https://github-readme-stats.vercel.app/api?username=sazid63&show_icons=true&include_all_commits=true&count_private=true&hide_rank=true&bg_color=0D1117&title_color=E6EDF3&text_color=8B949E&icon_color=58A6FF&border_color=30363D&card_width=440" width="49%" alt="GitHub stats" />
+<img src="https://github-readme-stats.vercel.app/api?username=sazid63&show_icons=true&hide_rank=true&bg_color=0D1117&title_color=E6EDF3&text_color=9CA3AF&icon_color=58A6FF&border_color=30363D" width="49%" alt="GitHub statistics" />
+<img src="https://streak-stats.demolab.com?user=sazid63&background=0D1117&border=30363D&stroke=30363D&ring=58A6FF&fire=58A6FF&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=58A6FF&sideLabels=9CA3AF&dates=9CA3AF" width="49%" alt="GitHub contribution streak" />
 
 <br/><br/>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sazid63/sazid63/output/github-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sazid63/sazid63/output/github-snake.svg" />
-  <img alt="Contribution calendar animation" src="https://raw.githubusercontent.com/sazid63/sazid63/output/github-snake-dark.svg" width="100%" />
+  <img src="https://raw.githubusercontent.com/sazid63/sazid63/output/github-snake-dark.svg" width="100%" alt="Animated contribution calendar" />
 </picture>
 
 </div>
 
 ## Writing
 
-Recent stories on [Medium](https://medium.com/@sajidhossain04):
+A few recent articles published on Medium and *Towards AI*:
 
-<ul>
-<!-- BLOG-POST-LIST:START --><li><a href="https://pub.towardsai.net/your-ai-coding-agent-needs-a-security-harness-5d8a6ebf7fad?source=rss-e6d8f75b5a5b------2">Your AI Coding Agent Needs a Security Harness</a> <sub>· Nov 28, 2026</sub></li>
-<li><a href="https://pub.towardsai.net/october-2026-the-month-ai-went-wild-and-the-internet-became-the-new-wild-west-304cb7f71383?source=rss-e6d8f75b5a5b------2">October 2026: The Month AI Went Wild — And the Internet Became the New Wild West</a> <sub>· Nov 16, 2026</sub></li>
-<li><a href="https://pub.towardsai.net/inside-moltbook-what-a-social-network-for-ai-agents-really-tells-us-00beea633946?source=rss-e6d8f75b5a5b------2">Inside Moltbook: What a Social Network for AI Agents Really Tells Us</a> <sub>· Nov 13, 2026</sub></li>
-<!-- BLOG-POST-LIST:END -->
-</ul>
+- [Your AI Coding Agent Needs a Security Harness](https://pub.towardsai.net/your-ai-coding-agent-needs-a-security-harness-5d8a6ebf7fad)
+- [October 2026: The Month AI Went Wild](https://pub.towardsai.net/october-2026-the-month-ai-went-wild-and-the-internet-became-the-new-wild-west-304cb7f71383)
+- [Inside Moltbook: What a Social Network for AI Agents Really Tells Us](https://pub.towardsai.net/inside-moltbook-what-a-social-network-for-ai-agents-really-tells-us-00beea633946)
 
-## Contact
+## Find me
 
-The best way to reach Sajid is [LinkedIn](https://www.linkedin.com/in/sajid-hossain-386149236/). More of my work is on my [portfolio](https://sazid63.netlify.app), [Hugging Face](https://huggingface.co/sazid63) and [Medium](https://medium.com/@sajidhossain04).
+- **Professional:** [LinkedIn](https://www.linkedin.com/in/sajid-hossain-386149236/)
+- **Writing:** [Medium](https://medium.com/@sajidhossain04)
+- **Portfolio:** [sazid63.netlify.app](https://sazid63.netlify.app)
+- **AI work:** [Hugging Face](https://huggingface.co/sazid63)
 
-<sub>Security research shown here is for authorized testing and education.</sub>
+<sub>Security work is intended for authorized testing, research and education.</sub>
