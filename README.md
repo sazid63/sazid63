@@ -13,9 +13,9 @@
 
 ## About
 
-I build practical software at the intersection of **cybersecurity, OSINT, AI and automation**. I’m especially interested in local-first tools, safer AI-assisted development, and making technical workflows easier to use.
+Sajid Hossain builds practical software across **cybersecurity, OSINT, AI and automation**, with a focus on local-first tools, safer AI-assisted development, and simplifying complex technical workflows.
 
-I also write about AI, security and the changing internet. Some of my writing has been published in *Towards AI*.
+His writing explores AI, cybersecurity and the evolving internet, with articles published in *Towards AI*.
 
 <img src="./assets/terminal.svg" width="100%" alt="Animated terminal showing a short introduction and selected public projects" />
 
