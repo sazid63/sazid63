@@ -107,10 +107,6 @@ A learning-focused project documenting the process of building a small network i
 
 <br/><br/>
 
-<img src="https://ghchart.rshah.org/58A6FF/sazid63" width="100%" alt="GitHub contribution calendar heatmap" />
-
-<br/><br/>
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sazid63/sazid63/output/github-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sazid63/sazid63/output/github-snake.svg" />
