@@ -35,7 +35,7 @@ Also built: [Symcalc](https://github.com/sazid63/Symcalc) for interactive calcul
 
 - **Intel · dokimi:** Two merged fixes for [repository task symlink handling](https://github.com/intel/dokimi/pull/1610) and [task JSON path handling](https://github.com/intel/dokimi/pull/1611).
 - **React · Yoga:** Two merged C++ fixes to [preserve shared child ownership](https://github.com/react/yoga/pull/2202) and [reset only owned children](https://github.com/react/yoga/pull/2203).
-- **Meta FAIR · PyTorch3D:** Listed in the project's [contributor record](https://github.com/facebookresearch/pytorch3d/graphs/contributors).
+- **Meta FAIR · PyTorch3D:** Merged [a fix to CPU and CUDA trilinear splatting near volume boundaries](https://github.com/facebookresearch/pytorch3d/pull/2078).
 
 ## Forks and work in progress
 
@@ -45,6 +45,8 @@ I use forks to develop and test proposed upstream changes. My [Ansible Lint](htt
 
 - **Kaggle:** [Pandas](https://www.kaggle.com/learn/certification/sajidhossain004/pandas), [Time Series](https://www.kaggle.com/learn/certification/sajidhossain004/time-series), and [Geospatial Analysis](https://www.kaggle.com/learn/certification/sajidhossain004/geospatial-analysis).
 - **DataCamp:** Course completion in [Working with the OpenAI API](https://www.datacamp.com/completed/statement-of-accomplishment/course/55bedee85dfcbfa714c39a9183a9bd36982c894e) and [Introduction to Data Security](https://www.datacamp.com/completed/statement-of-accomplishment/course/601e762e209a1eb18648f4eb3475f0a3930b2455).
+
+**Professional development:** OPSWAT Academy [Introduction to Critical Infrastructure Protection](https://learn.opswatacademy.com/certificate/IyG2CqICMw/credential) badge.
 
 ## What I work with
 
