@@ -62,8 +62,19 @@ I use forks to develop and test proposed upstream changes. My [Ansible Lint](htt
 
 <div align="center">
 
-<img src="https://github-stats-extended.vercel.app/api?username=sazid63&show_icons=true&hide_rank=true&bg_color=0D1117&title_color=E6EDF3&text_color=9CA3AF&icon_color=58A6FF&border_color=30363D" width="49%" alt="GitHub statistics: commits, stars, pull requests and issues" />
-<img src="https://streak-stats.demolab.com?user=sazid63&background=0D1117&border=30363D&stroke=30363D&ring=58A6FF&fire=58A6FF&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=58A6FF&sideLabels=9CA3AF&dates=9CA3AF" width="49%" alt="GitHub contribution streak" />
+<table>
+  <tr>
+    <td valign="top" width="50%" align="center"><img src="https://github-stats-extended.vercel.app/api?username=sazid63&show_icons=true&hide_rank=true&bg_color=0D1117&title_color=E6EDF3&text_color=9CA3AF&icon_color=58A6FF&border_color=30363D" width="415" alt="GitHub statistics: commits, stars, pull requests and issues" /></td>
+    <td valign="top" width="50%" align="center">
+      <strong>Merged upstream</strong><br/>
+      <a href="https://github.com/facebookresearch/pytorch3d/pull/2078">PyTorch3D</a> &middot;
+      <a href="https://github.com/react/yoga/pulls?q=is%3Apr+is%3Amerged+author%3Asazid63">React Yoga</a> &middot;
+      <a href="https://github.com/intel/dokimi/pulls?q=is%3Apr+is%3Amerged+author%3Asazid63">Intel dokimi</a>
+      <br/><br/>
+      <img src="https://streak-stats.demolab.com?user=sazid63&background=0D1117&border=30363D&stroke=30363D&ring=58A6FF&fire=58A6FF&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=58A6FF&sideLabels=9CA3AF&dates=9CA3AF" width="415" alt="GitHub contribution streak" />
+    </td>
+  </tr>
+</table>
 
 <br/><br/>
 
