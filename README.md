@@ -21,71 +21,30 @@ Sajid Hossain builds practical software across **cybersecurity, OSINT, AI and au
 
 ## Selected projects
 
-<table>
-<tr>
-<td width="50%" valign="top">
+| Project | What it does |
+| --- | --- |
+| **[NIDS Mini](https://aibuildproject.vercel.app/)** · [Source](https://github.com/sazid63/NIDS-Mini-Create-Your-Own-AI) | A six-part beginner's guide to building a Python network intrusion detector, from preparing CIC-IDS2017 data to evaluating the model and exporting it to ONNX. An educational project, not a production detector. |
+| **[OSINT Workstation](https://github.com/sazid63/OSINT-Workstation)** | A local-first Windows investigation toolkit that combines SearXNG, SpiderFoot, and a workflow for turning collection results into graphs and reports. |
+| **[Honeypot](https://github.com/sazid63/Honeypot)** | A Rust project for collecting and monitoring activity in a deception environment. |
+| **[KaliDesk](https://github.com/sazid63/KaliDesk)** | A Windows desktop workbench that runs selected Linux security tools in WSL2. |
+| **[OpenCode Shield](https://github.com/sazid63/Opencode-Shield)** | A curated set of MCP integrations, guardrail plugins, and review skills for security-minded AI development, with attribution to upstream projects. |
 
-**[KaliDesk](https://github.com/sazid63/KaliDesk)**
+Also built: [Symcalc](https://github.com/sazid63/Symcalc) for interactive calculus, a [Copiale cipher CLI](https://github.com/sazid63/Copiale-Translator), and [HandOfGOD](https://handofgod.vercel.app/), a short pixel-art game.
 
-A Windows security workbench that brings selected Linux security tools into an isolated WSL2 environment with a desktop interface.
+## Upstream contributions
 
-<sub>Python · WSL2 · Desktop tooling</sub>
+- **Intel · dokimi:** Two merged fixes for [repository task symlink handling](https://github.com/intel/dokimi/pull/1610) and [task JSON path handling](https://github.com/intel/dokimi/pull/1611).
+- **React · Yoga:** Two merged C++ fixes to [preserve shared child ownership](https://github.com/react/yoga/pull/2202) and [reset only owned children](https://github.com/react/yoga/pull/2203).
+- **Meta FAIR · PyTorch3D:** Listed in the project's [contributor record](https://github.com/facebookresearch/pytorch3d/graphs/contributors).
 
-</td>
-<td width="50%" valign="top">
+## Forks and work in progress
 
-**[OSINT-Workstation](https://github.com/sazid63/OSINT-Workstation)**
+I use forks to develop and test proposed upstream changes. My [Ansible Lint](https://github.com/sazid63/ansible-lint), [Windows Terminal](https://github.com/sazid63/terminal), and [Docker Agent](https://github.com/sazid63/docker-agent) forks are working copies, not original projects or evidence that a change has shipped upstream.
 
-A local-first OSINT environment for Windows, combining search, collection and investigation workflows.
+## Selected coursework
 
-<sub>Python · SearXNG · SpiderFoot</sub>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-**[Symcalc](https://github.com/sazid63/Symcalc)**
-
-A university-level calculus tool with symbolic operations and interactive graphs.
-
-<sub>Python · SymPy · Flask</sub>
-
-</td>
-<td width="50%" valign="top">
-
-**[Copiale-Translator](https://github.com/sazid63/Copiale-Translator)**
-
-A small, dependency-free Python tool for encoding and decoding the historical Copiale cipher.
-
-<sub>Python · Cryptography · CLI</sub>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-**[HandOfGOD](https://github.com/sazid63/HandOfGOD)**
-
-A short pixel-art game with hand-drawn visuals, animation and a playable web version.
-
-<sub>Game development · Pixel art</sub>
-
-<br/>
-<a href="https://handofgod.vercel.app/">Play the game ↗</a>
-
-</td>
-<td width="50%" valign="top">
-
-**[NIDS-Mini](https://github.com/sazid63/NIDS-Mini-Create-Your-Own-AI)**
-
-A learning-focused project documenting the process of building a small network intrusion detection model.
-
-<sub>Python · Machine learning · Security</sub>
-
-</td>
-</tr>
-</table>
+- **Kaggle:** [Pandas](https://www.kaggle.com/learn/certification/sajidhossain004/pandas), [Time Series](https://www.kaggle.com/learn/certification/sajidhossain004/time-series), and [Geospatial Analysis](https://www.kaggle.com/learn/certification/sajidhossain004/geospatial-analysis).
+- **DataCamp:** Course completion in [Working with the OpenAI API](https://www.datacamp.com/completed/statement-of-accomplishment/course/55bedee85dfcbfa714c39a9183a9bd36982c894e) and [Introduction to Data Security](https://www.datacamp.com/completed/statement-of-accomplishment/course/601e762e209a1eb18648f4eb3475f0a3930b2455).
 
 ## What I work with
 
