@@ -33,6 +33,7 @@ Also built: [Symcalc](https://github.com/sazid63/Symcalc) for interactive calcul
 
 ## Upstream contributions
 
+- **Docker — Docker Agent:** Merged [a runtime fix that prevents duplicate prompts on retry](https://github.com/docker/docker-agent/pull/5171).
 - **Intel · dokimi:** Two merged fixes for [repository task symlink handling](https://github.com/intel/dokimi/pull/1610) and [task JSON path handling](https://github.com/intel/dokimi/pull/1611).
 - **React · Yoga:** Two merged C++ fixes to [preserve shared child ownership](https://github.com/react/yoga/pull/2202) and [reset only owned children](https://github.com/react/yoga/pull/2203).
 - **Meta FAIR · PyTorch3D:** Merged [a fix to CPU and CUDA trilinear splatting near volume boundaries](https://github.com/facebookresearch/pytorch3d/pull/2078).
