@@ -13,9 +13,9 @@
 
 ## About
 
-I’m Sajid Hossain. I build defensive AI and security tools, and I try to make the results easy for someone else to reproduce. My recent work focuses on model intake, permissions for AI agents, and putting the checks next to the code.
+Sajid Hossain builds defensive AI and security tools and makes the results easy for others to reproduce. His recent work focuses on model intake, permissions for AI agents, and keeping verification checks alongside the code.
 
-**Currently building:** Reproducible checks for AI tools that read documents, load model artifacts, or take actions. I document what the tests don't cover alongside what passed.
+**Currently building:** Sajid is developing reproducible checks for AI tools that read documents, load model artifacts, or take actions. He documents what the tests cover, what passed, and what remains untested.
 
 <img src="./assets/terminal.svg" width="100%" alt="Animated terminal showing a short introduction and selected public projects" />
 
