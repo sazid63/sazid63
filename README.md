@@ -44,6 +44,11 @@ Sajid Hossain builds defensive AI and security tools and makes the results easy 
 
 Also built: a [Copiale cipher CLI](https://github.com/sazid63/Copiale-Translator), and [HandOfGOD](https://handofgod.vercel.app/), a short pixel-art game.
 
+## Defensive security labs
+
+- **What does a home security dashboard actually show?** [See the HomeSIEM demo screen](https://github.com/sazid63/HomeSIEM/blob/e05ea1d134c5f285d9dfb8b814e7b174113b7ae8/docs/homesiem-demo.png). The events are synthetic; the [privacy tests](https://github.com/sazid63/HomeSIEM/blob/e05ea1d134c5f285d9dfb8b814e7b174113b7ae8/tests/test_public_export.py) show what stays out of the public demo.
+- **What does a decoy service record?** [Honeypot](https://github.com/sazid63/Honeypot) is a low-interaction Rust sensor that writes connection attempts to JSONL. The [threat model](https://github.com/sazid63/Honeypot/blob/105608891007d8200af3b072e517f64e70317f8b/docs/THREAT-MODEL.md) explains its limits.
+
 ## Upstream contributions
 
 ### Merged upstream
