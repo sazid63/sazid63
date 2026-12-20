@@ -118,5 +118,9 @@ A few recent articles published on Medium and *Towards AI*:
 
 ## Find me
 
-<table>\n<tbody>\n  <tr>\n    <td><a href="https://www.linkedin.com/in/sajid-hossain-386149236/">LinkedIn</a></td>\n    <td><a href="https://sazid63.netlify.app">sazid63.netlify.app</a></td>\n  </tr>\n  <tr>\n    <td><a href="https://medium.com/@sajidhossain04">Medium</a></td>\n    <td><a href="https://huggingface.co/sazid63">Hugging Face</a></td>\n  </tr>\n  <tr>\n    <td><a href="https://substack.com/@sazid63">Substack</a></td>\n    <td><a href="https://www.kaggle.com/sajidhossain004">Kaggle</a></td>\n  </tr>\n</tbody>\n</table>\n
+- **Professional:** [LinkedIn](https://www.linkedin.com/in/sajid-hossain-386149236/)
+- **Writing:** [Medium](https://medium.com/@sajidhossain04), [Substack](https://substack.com/@sazid63)
+- **Portfolio:** [sazid63.netlify.app](https://sazid63.netlify.app)
+- **AI work:** [Hugging Face](https://huggingface.co/sazid63), [Kaggle](https://www.kaggle.com/sajidhossain004)
+
 <sub>Security work is intended for authorized testing, research and education.</sub>
