@@ -13,7 +13,7 @@
 
 ## About
 
-Sajid Hossain builds defensive AI and security tools and makes the results easy for others to reproduce. His recent work focuses on model intake, permissions for AI agents, and keeping verification checks alongside the code.
+Sajid Hossain builds defensive AI and security tools and makes the results easy for others to reproduce. His recent work focuses on model intake, permissions for AI agents, and keeping verification checks alongside the code. Kalidesk and ArchResidenceBD are his Flagship products.
 
 **Currently building:** Sajid is developing reproducible checks for AI tools that read documents, load model artifacts, or take actions. He documents what the tests cover, what passed, and what remains untested.
 
@@ -21,7 +21,7 @@ Sajid Hossain builds defensive AI and security tools and makes the results easy 
 
 ## Proof of work
 
-**[60 tests passed](https://github.com/sazid63/chatbot-policy-lab/blob/main/PORTFOLIO.md)** across three defensive AI security projects. The same test suite ran on Windows, GitHub Actions, and Kaggle. **[7 verified merged PRs](#upstream-contributions)** across five repositories outside my account (checked December 20, 2026).
+**[60 tests passed](https://github.com/sazid63/chatbot-policy-lab/blob/main/PORTFOLIO.md)** across three defensive AI security projects. The same test suite ran on Windows, GitHub Actions, and Kaggle. **[Outstanding](#upstream-contributions)** across five repositories outside my account (checked December 20, 2026).
 
 | Project | What I built | What you can verify |
 | --- | --- | --- |
