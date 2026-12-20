@@ -15,7 +15,7 @@
 
 Sajid Hossain builds defensive AI and security tools and makes the results easy for others to reproduce. His recent work focuses on model intake, permissions for AI agents, and keeping verification checks alongside the code. Kalidesk and ArchResidenceBD are his Flagship products.
 
-**Currently building:** Sajid is developing reproducible checks for AI tools that read documents, load model artifacts, or take actions. He documents what the tests cover, what passed, and what remains untested.
+**Currently building:** Developing reproducible checks for AI tools that read documents, load model artifacts, or take actions. He documents what the tests cover, what passed, and what remains untested.
 
 <img src="./assets/terminal.svg" width="100%" alt="Animated terminal showing a short introduction and selected public projects" />
 
