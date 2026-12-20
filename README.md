@@ -21,7 +21,7 @@ Sajid Hossain builds defensive AI and security tools and makes the results easy 
 
 ## Proof of work
 
-**[60 tests passed](https://github.com/sazid63/chatbot-policy-lab/blob/main/PORTFOLIO.md)** across three defensive AI security projects. The same test suite ran on Windows, GitHub Actions, and Kaggle. **[Outstanding](#upstream-contributions)** across five repositories outside my account (checked December 20, 2026).
+**[60 tests passed](https://github.com/sazid63/chatbot-policy-lab/blob/main/PORTFOLIO.md)** across three defensive AI security projects. The same test suite ran on Windows, GitHub Actions, and Kaggle. **[Outstanding Pr merges](#upstream-contributions)** across Meta, Intel, Docker, Microsoft and many Reputed Repositories.
 
 | Project | What I built | What you can verify |
 | --- | --- | --- |
@@ -50,7 +50,7 @@ Also built: a [Copiale cipher CLI](https://github.com/sazid63/Copiale-Translator
 
 - **Docker — Docker Agent:** Merged [a runtime fix that prevents duplicate prompts on retry](https://github.com/docker/docker-agent/pull/5171).
 - **Intel · dokimi:** Two merged fixes for [repository task symlink handling](https://github.com/intel/dokimi/pull/1610) and [task JSON path handling](https://github.com/intel/dokimi/pull/1611).
-- **React · Yoga:** Two merged C++ fixes to [preserve shared child ownership](https://github.com/react/yoga/pull/2202) and [reset only owned children](https://github.com/react/yoga/pull/2203).
+- **Meta · React · Yoga:** Two merged C++ fixes to [preserve shared child ownership](https://github.com/react/yoga/pull/2202) and [reset only owned children](https://github.com/react/yoga/pull/2203).
 - **Aegis:** Merged [a correction to the policy templates](https://github.com/Acacian/aegis/pull/41).
 - **pkgxray:** Merged [a first-run guide for Cursor users](https://github.com/adamsjack711-ux/pkgxray/pull/137).
 
