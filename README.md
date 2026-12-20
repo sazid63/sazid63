@@ -46,11 +46,18 @@ Also built: a [Copiale cipher CLI](https://github.com/sazid63/Copiale-Translator
 
 ## Upstream contributions
 
+### Merged upstream
+
 - **Docker — Docker Agent:** Merged [a runtime fix that prevents duplicate prompts on retry](https://github.com/docker/docker-agent/pull/5171).
 - **Intel · dokimi:** Two merged fixes for [repository task symlink handling](https://github.com/intel/dokimi/pull/1610) and [task JSON path handling](https://github.com/intel/dokimi/pull/1611).
 - **React · Yoga:** Two merged C++ fixes to [preserve shared child ownership](https://github.com/react/yoga/pull/2202) and [reset only owned children](https://github.com/react/yoga/pull/2203).
 - **Aegis:** Merged [a correction to the policy templates](https://github.com/Acacian/aegis/pull/41).
 - **pkgxray:** Merged [a first-run guide for Cursor users](https://github.com/adamsjack711-ux/pkgxray/pull/137).
+
+### Proposed upstream changes (open)
+
+- **Microsoft · Windows Terminal and WinGet:** [fix stale scrollback rendering](https://github.com/microsoft/terminal/pull/21055) and [add a timeout for stalled downloads](https://github.com/microsoft/winget-cli/pull/6731).
+- **Meta Research · MeshFlow:** [fix topology padding for small meshes](https://github.com/facebookresearch/meshflow/pull/23).
 
 ## Forks and work in progress
 
