@@ -15,7 +15,9 @@
 
 I’m Sajid Hossain. I build defensive AI and security tools, and I try to make the results easy for someone else to reproduce. My recent work focuses on model intake, permissions for AI agents, and putting the checks next to the code.
 
+**Currently building:** Reproducible checks for AI tools that read documents, load model artifacts, or take actions. I document what the tests don't cover alongside what passed.
 
+<img src="./assets/terminal.svg" width="100%" alt="Animated terminal showing a short introduction and selected public projects" />
 
 ## Proof of work
 
@@ -27,22 +29,20 @@ I’m Sajid Hossain. I build defensive AI and security tools, and I try to make 
 | **[Model Intake Scanner](https://github.com/sazid63/model-intake-scanner)** | A review tool that compares two Hugging Face inventories for a pinned revision without loading weights. | [56 file listings across 3 public model revisions](https://github.com/sazid63/model-intake-scanner/blob/1ad869dce10bcdcea6c675c4280f71f656728979/results/public-hf-benchmark.json). All went to manual review. |
 | **[Restricted Task Agent](https://github.com/sazid63/restricted-task-agent)** | A fixed set of actions with an independent checker for the resulting audit records. | [16 synthetic cases](https://github.com/sazid63/restricted-task-agent/blob/227a66d03bd1878f77442527291a3fb3ea641aee/evidence/summary.json): 4 allowed, 12 denied, and zero task calls from the denied cases. |
 | **[NIDS Mini](https://aibuildproject.vercel.app/)** | A teaching project that walks through building a small network intrusion detector in Python. | [6 guided sections](https://github.com/sazid63/NIDS-Mini-Create-Your-Own-AI#what-the-guide-teaches), from preparing the data to exporting the model to ONNX. |
-
-**Currently building:** Reproducible checks for AI tools that read documents, load model artifacts, or take actions. I document what the tests don't cover alongside what passed.
-
-<img src="./assets/terminal.svg" width="100%" alt="Animated terminal showing a short introduction and selected public projects" />
+| **[HomeSIEM demo](https://github.com/sazid63/HomeSIEM/tree/e05ea1d134c5f285d9dfb8b814e7b174113b7ae8)** | A terminal dashboard for security triage, using synthetic network data. | Reran all [4 privacy tests](https://github.com/sazid63/HomeSIEM/blob/e05ea1d134c5f285d9dfb8b814e7b174113b7ae8/tests/test_public_export.py) on the pinned 14-file demo export. All passed; this is not a live deployment. |
+| **[GGA development benchmark](https://github.com/sazid63/gga-benchmark-backup/tree/8bc0040959e2dd5932211f64b98dec4744115362)** | Saved raw traces from early gameplay-agent experiments. | [26 recorded trials across 5 synthetic games](https://github.com/sazid63/gga-benchmark-backup/tree/8bc0040959e2dd5932211f64b98dec4744115362), with seeds, scores, and action latencies. Not Kaggle leaderboard results. |
+| **[Symcalc](https://github.com/sazid63/Symcalc)** | A symbolic calculus solver with web and desktop interfaces. | [21 selectable operations across 4 groups](https://github.com/sazid63/Symcalc/blob/f53bc3424a7f95c651f48a86f000342e609bca1e/main.py#L50-L344), including integration, ODEs, and Laplace transforms. |
 
 ## Selected projects
 
 | Project | What it does |
 | --- | --- |
-| **[NIDS Mini](https://aibuildproject.vercel.app/)** · [Source](https://github.com/sazid63/NIDS-Mini-Create-Your-Own-AI) | A six-part beginner's guide to building a Python network intrusion detector, from preparing CIC-IDS2017 data to evaluating the model and exporting it to ONNX. An educational project, not a production detector. |
 | **[OSINT Workstation](https://github.com/sazid63/OSINT-Workstation)** | A local-first Windows investigation toolkit that combines SearXNG, SpiderFoot, and a workflow for turning collection results into graphs and reports. |
 | **[Honeypot](https://github.com/sazid63/Honeypot)** | A Rust project for collecting and monitoring activity in a deception environment. |
 | **[KaliDesk](https://github.com/sazid63/KaliDesk)** | A Windows desktop workbench that runs selected Linux security tools in WSL2. |
 | **[OpenCode Shield](https://github.com/sazid63/Opencode-Shield)** | A curated set of MCP integrations, guardrail plugins, and review skills for security-minded AI development, with attribution to upstream projects. |
 
-Also built: [Symcalc](https://github.com/sazid63/Symcalc) for interactive calculus, a [Copiale cipher CLI](https://github.com/sazid63/Copiale-Translator), and [HandOfGOD](https://handofgod.vercel.app/), a short pixel-art game.
+Also built: a [Copiale cipher CLI](https://github.com/sazid63/Copiale-Translator), and [HandOfGOD](https://handofgod.vercel.app/), a short pixel-art game.
 
 ## Upstream contributions
 
