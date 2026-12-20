@@ -13,9 +13,22 @@
 
 ## About
 
-Sajid Hossain builds practical software across **cybersecurity, OSINT, AI and automation**, with a focus on local-first tools, safer AI-assisted development, and simplifying complex technical workflows.
+I’m Sajid Hossain. I build defensive AI and security tools, and I try to make the results easy for someone else to reproduce. My recent work focuses on model intake, permissions for AI agents, and putting the checks next to the code.
 
 
+
+## Proof of work
+
+**[60 tests passed](https://github.com/sazid63/chatbot-policy-lab/blob/main/PORTFOLIO.md)** across three defensive AI security projects. The same test suite ran on Windows, GitHub Actions, and Kaggle. **[7 verified merged PRs](#upstream-contributions)** across five repositories outside my account (checked December 20, 2026).
+
+| Project | What I built | What you can verify |
+| --- | --- | --- |
+| **[Chatbot Policy Lab](https://github.com/sazid63/chatbot-policy-lab)** | A small FAQ router that suggests a public topic. A separate policy decides whether the chatbot may read the source. | [21 tests and 13 held-out synthetic questions](https://github.com/sazid63/chatbot-policy-lab/blob/c6a8b54dca0dc814e4add1d506ae4fc2ace94539/results/router_evaluation.json): 6 correctly routed, 7 abstentions, including 3 missed valid questions. |
+| **[Model Intake Scanner](https://github.com/sazid63/model-intake-scanner)** | A review tool that compares two Hugging Face inventories for a pinned revision without loading weights. | [56 file listings across 3 public model revisions](https://github.com/sazid63/model-intake-scanner/blob/1ad869dce10bcdcea6c675c4280f71f656728979/results/public-hf-benchmark.json). All went to manual review. |
+| **[Restricted Task Agent](https://github.com/sazid63/restricted-task-agent)** | A fixed set of actions with an independent checker for the resulting audit records. | [16 synthetic cases](https://github.com/sazid63/restricted-task-agent/blob/227a66d03bd1878f77442527291a3fb3ea641aee/evidence/summary.json): 4 allowed, 12 denied, and zero task calls from the denied cases. |
+| **[NIDS Mini](https://aibuildproject.vercel.app/)** | A teaching project that walks through building a small network intrusion detector in Python. | [6 guided sections](https://github.com/sazid63/NIDS-Mini-Create-Your-Own-AI#what-the-guide-teaches), from preparing the data to exporting the model to ONNX. |
+
+**Currently building:** Reproducible checks for AI tools that read documents, load model artifacts, or take actions. I document what the tests don't cover alongside what passed.
 
 <img src="./assets/terminal.svg" width="100%" alt="Animated terminal showing a short introduction and selected public projects" />
 
@@ -36,7 +49,8 @@ Also built: [Symcalc](https://github.com/sazid63/Symcalc) for interactive calcul
 - **Docker — Docker Agent:** Merged [a runtime fix that prevents duplicate prompts on retry](https://github.com/docker/docker-agent/pull/5171).
 - **Intel · dokimi:** Two merged fixes for [repository task symlink handling](https://github.com/intel/dokimi/pull/1610) and [task JSON path handling](https://github.com/intel/dokimi/pull/1611).
 - **React · Yoga:** Two merged C++ fixes to [preserve shared child ownership](https://github.com/react/yoga/pull/2202) and [reset only owned children](https://github.com/react/yoga/pull/2203).
-- **Meta FAIR · PyTorch3D:** Merged [a fix to CPU and CUDA trilinear splatting near volume boundaries](https://github.com/facebookresearch/pytorch3d/pull/2078).
+- **Aegis:** Merged [a correction to the policy templates](https://github.com/Acacian/aegis/pull/41).
+- **pkgxray:** Merged [a first-run guide for Cursor users](https://github.com/adamsjack711-ux/pkgxray/pull/137).
 
 ## Forks and work in progress
 
@@ -68,7 +82,7 @@ I use forks to develop and test proposed upstream changes. My [Ansible Lint](htt
     <td valign="top" width="50%" align="center"><img src="https://github-stats-extended.vercel.app/api?username=sazid63&show_icons=true&hide_rank=true&bg_color=0D1117&title_color=E6EDF3&text_color=9CA3AF&icon_color=58A6FF&border_color=30363D" width="415" alt="GitHub statistics: commits, stars, pull requests and issues" /></td>
     <td valign="top" width="50%" align="center">
       <strong>Merged upstream</strong><br/>
-      <a href="https://github.com/facebookresearch/pytorch3d/pull/2078">PyTorch3D</a> &middot;
+      <a href="https://github.com/docker/docker-agent/pull/5171">Docker Agent</a> &middot;
       <a href="https://github.com/react/yoga/pulls?q=is%3Apr+is%3Amerged+author%3Asazid63">React Yoga</a> &middot;
       <a href="https://github.com/intel/dokimi/pulls?q=is%3Apr+is%3Amerged+author%3Asazid63">Intel dokimi</a>
       <br/><br/>
