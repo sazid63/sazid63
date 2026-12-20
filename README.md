@@ -119,8 +119,8 @@ A few recent articles published on Medium and *Towards AI*:
 ## Find me
 
 - **Professional:** [LinkedIn](https://www.linkedin.com/in/sajid-hossain-386149236/)
-- **Writing:** [Medium](https://medium.com/@sajidhossain04)
+- **Writing:** [Medium](https://medium.com/@sajidhossain04), [Substack](https://substack.com/@sazid63)
 - **Portfolio:** [sazid63.netlify.app](https://sazid63.netlify.app)
-- **AI work:** [Hugging Face](https://huggingface.co/sazid63)
+- **AI work:** [Hugging Face](https://huggingface.co/sazid63), [Kaggle](https://www.kaggle.com/sajidhossain004)
 
 <sub>Security work is intended for authorized testing, research and education.</sub>
