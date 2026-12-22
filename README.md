@@ -105,22 +105,22 @@ I use forks to develop and test proposed upstream changes. My [Ansible Lint](htt
 
 <table>
   <tr>
-    <td valign="top" width="50%" align="center"><img src="https://github-stats-extended.vercel.app/api?username=sazid63&show_icons=true&hide_rank=true&bg_color=0D1117&title_color=E6EDF3&text_color=9CA3AF&icon_color=58A6FF&border_color=30363D" width="415" alt="GitHub statistics: commits, stars, pull requests and issues" /></td>
+    <td valign="top" width="50%" align="center"><img src="https://github-stats-extended.vercel.app/api?username=sazid63&show_icons=true&hide_rank=true&bg_color=0D1117&title_color=E6EDF3&text_color=9CA3AF&icon_color=58A6FF&border_color=30363D&cache_seconds=1800" width="415" alt="GitHub statistics: commits, stars, pull requests and issues" /></td>
     <td valign="top" width="50%" align="center">
       <strong>Merged upstream</strong><br/>
       <a href="https://github.com/docker/docker-agent/pull/5171">Docker Agent</a> &middot;
       <a href="https://github.com/react/yoga/pulls?q=is%3Apr+is%3Amerged+author%3Asazid63">React Yoga</a> &middot;
       <a href="https://github.com/intel/dokimi/pulls?q=is%3Apr+is%3Amerged+author%3Asazid63">Intel dokimi</a>
       <br/><br/>
-      <img src="https://streak-stats.demolab.com?user=sazid63&background=0D1117&border=30363D&stroke=30363D&ring=58A6FF&fire=58A6FF&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=58A6FF&sideLabels=9CA3AF&dates=9CA3AF" width="415" alt="GitHub contribution streak" />
+      <img src="https://streak-stats.demolab.com?user=sazid63&background=0D1117&border=30363D&stroke=30363D&ring=58A6FF&fire=58A6FF&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=58A6FF&sideLabels=9CA3AF&dates=9CA3AF&v=20261222" width="415" alt="GitHub contribution streak" />
     </td>
   </tr>
 </table>
 
 <h3>Repository languages</h3>
 <p align="center">
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=sazid63&amp;theme=github_dark" alt="Languages by repository count" />
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=sazid63&amp;theme=github_dark" alt="Languages by commit count" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=sazid63&amp;theme=github_dark&amp;v=20261222" alt="Languages by repository count" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=sazid63&amp;theme=github_dark&amp;v=20261222" alt="Languages by commit count" />
 </p>
 
 <h3>Contribution activity</h3>
