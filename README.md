@@ -103,30 +103,22 @@ I use forks to develop and test proposed upstream changes. My [Ansible Lint](htt
 
 <div align="center">
 
-<table width="100%">
+<table>
   <tr>
-    <td valign="top" width="50%">
-      <h3>Public repository activity</h3>
-      ⭐ <strong>80</strong> stars across <a href="https://github.com/sazid63?tab=repositories&amp;q=&amp;type=source">21 public non-fork repositories</a><br/>
-      🔀 <strong><a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3Asazid63&amp;type=pullrequests">98</a></strong> public pull requests<br/>
-      ✅ <strong><a href="https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Asazid63&amp;type=pullrequests">71</a></strong> merged public pull requests<br/>
-      📝 <strong><a href="https://github.com/search?q=is%3Aissue+is%3Apublic+author%3Asazid63&amp;type=issues">2</a></strong> public issues opened
-    </td>
-    <td valign="top" width="50%">
-      <h3>Contribution calendar</h3>
-      🟩 <strong><a href="https://github.com/sazid63#year-link-2026">1,556</a></strong> recorded contributions in the last year<br/>
-      🔥 <strong>3 days</strong> current streak<br/>
-      📈 <strong>16 days</strong> longest streak in the visible calendar<br/><br/>
-      <strong>Selected upstream merges:</strong><br/>
+    <td valign="top" width="50%" align="center"><a href="https://github.com/sazid63?tab=repositories"><img src="./assets/github-verified-stats.svg" width="415" alt="GitHub statistics: 80 stars, 21 public non-fork repos, 98 public PRs, 71 merged public PRs, 2 public issues" /></a></td>
+    <td valign="top" width="50%" align="center">
+      <strong>Merged upstream</strong><br/>
       <a href="https://github.com/docker/docker-agent/pull/5171">Docker Agent</a> &middot;
       <a href="https://github.com/react/yoga/pulls?q=is%3Apr+is%3Amerged+author%3Asazid63">React Yoga</a> &middot;
       <a href="https://github.com/intel/dokimi/pulls?q=is%3Apr+is%3Amerged+author%3Asazid63">Intel dokimi</a> &middot;
       <a href="https://github.com/posit-dev/pointblank/pull/690">Pointblank</a>
+      <br/><br/>
+      <a href="https://github.com/sazid63#year-link-2026"><img src="./assets/github-verified-streak.svg" width="415" alt="GitHub calendar: 1,556 recorded contributions in the past year; current streak 3 days; longest streak 16 days" /></a>
     </td>
   </tr>
 </table>
 
-<sub>Verified against GitHub on Dec 22, 2026. Pull requests include contributions to public repositories (including my own), not just upstream work. Calendar counts reflect recorded activity, not its quality.</sub>
+<sub>Verified Dec 22, 2026 · <a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3Asazid63&amp;type=pullrequests">Public PRs</a> · <a href="https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Asazid63&amp;type=pullrequests">Merged public PRs</a> include personal and upstream repositories.</sub>
 
 <h3>Repository languages</h3>
 <p align="center">
