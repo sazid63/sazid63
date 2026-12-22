@@ -11,6 +11,19 @@
 
 </div>
 
+<p align="center">
+  <img src="https://img.shields.io/badge/Based%20in-Dhaka%2C%20Bangladesh-30363D?style=flat-square&amp;logo=googlemaps&amp;logoColor=58A6FF" alt="Based in Dhaka, Bangladesh" />
+  <img src="https://img.shields.io/badge/Focus-AI%20Security%20%26%20Automation-1F6FEB?style=flat-square" alt="AI security and automation" />
+</p>
+
+<h3 align="center">Featured repositories</h3>
+<p align="center">
+  <a href="https://github.com/sazid63/model-intake-scanner"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=sazid63&amp;repo=model-intake-scanner&amp;bg_color=0D1117&amp;title_color=58A6FF&amp;text_color=9CA3AF&amp;icon_color=3FB950&amp;border_color=30363D&amp;cache_seconds=21600" alt="Model Intake Scanner repository card" /></a>
+  <a href="https://github.com/sazid63/restricted-task-agent"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=sazid63&amp;repo=restricted-task-agent&amp;bg_color=0D1117&amp;title_color=58A6FF&amp;text_color=9CA3AF&amp;icon_color=3FB950&amp;border_color=30363D&amp;cache_seconds=21600" alt="Restricted Task Agent repository card" /></a>
+  <a href="https://github.com/sazid63/chatbot-policy-lab"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=sazid63&amp;repo=chatbot-policy-lab&amp;bg_color=0D1117&amp;title_color=58A6FF&amp;text_color=9CA3AF&amp;icon_color=3FB950&amp;border_color=30363D&amp;cache_seconds=21600" alt="Chatbot Policy Lab repository card" /></a>
+  <a href="https://github.com/sazid63/HomeSIEM"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=sazid63&amp;repo=HomeSIEM&amp;bg_color=0D1117&amp;title_color=58A6FF&amp;text_color=9CA3AF&amp;icon_color=3FB950&amp;border_color=30363D&amp;cache_seconds=21600" alt="HomeSIEM demo repository card" /></a>
+</p>
+
 ## About
 
 Sajid Hossain builds defensive AI and security tools and makes the results easy for others to reproduce. His recent work focuses on model intake, permissions for AI agents, and keeping verification checks alongside the code. Kalidesk and ArchResidenceBD are his Flagship products.
@@ -21,7 +34,7 @@ Sajid Hossain builds defensive AI and security tools and makes the results easy 
 
 ## Proof of work
 
-**94 automated tests passed on GitHub Actions** across three AI security projects: 34 for Chatbot Policy Lab, 28 for Model Intake Scanner, and 32 for Restricted Task Agent. See the individual runs below. **[Outstanding Pr merges](#upstream-contributions)** across Meta, Intel, Docker, Microsoft and many Reputed Repositories.
+**94 automated tests passed on GitHub Actions** across three AI security projects: 34 for Chatbot Policy Lab, 28 for Model Intake Scanner, and 32 for Restricted Task Agent. See the individual runs below. See [merged and proposed upstream contributions](#upstream-contributions) for work across Meta, Intel, Docker, Microsoft, Posit and others.
 
 | Project | What I built | What you can verify |
 | --- | --- | --- |
@@ -56,6 +69,7 @@ Also built: a [Copiale cipher CLI](https://github.com/sazid63/Copiale-Translator
 - **Docker — Docker Agent:** Merged [a runtime fix that prevents duplicate prompts on retry](https://github.com/docker/docker-agent/pull/5171).
 - **Intel · dokimi:** Two merged fixes for [repository task symlink handling](https://github.com/intel/dokimi/pull/1610) and [task JSON path handling](https://github.com/intel/dokimi/pull/1611).
 - **Meta · React · Yoga:** Two merged C++ fixes to [preserve shared child ownership](https://github.com/react/yoga/pull/2202) and [reset only owned children](https://github.com/react/yoga/pull/2203).
+- **Posit · Pointblank:** Merged [paired numeric change summaries for matched table rows](https://github.com/posit-dev/pointblank/pull/690).
 - **Aegis:** Merged [a correction to the policy templates](https://github.com/Acacian/aegis/pull/41).
 - **pkgxray:** Merged [a first-run guide for Cursor users](https://github.com/adamsjack711-ux/pkgxray/pull/137).
 
@@ -103,7 +117,12 @@ I use forks to develop and test proposed upstream changes. My [Ansible Lint](htt
   </tr>
 </table>
 
-<br/><br/>
+<h3>Contribution activity</h3>
+<p align="center">
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sazid63&amp;theme=github_dark" alt="GitHub contribution activity over time" />
+</p>
+
+<br/>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sazid63/sazid63/output/github-snake-dark.svg" />
