@@ -117,12 +117,13 @@ I use forks to develop and test proposed upstream changes. My [Ansible Lint](htt
   </tr>
 </table>
 
-<h3>Contribution activity</h3>
+<h3>Repository languages</h3>
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=sazid63&amp;theme=github-dark&amp;hide_border=true&amp;area=true&amp;custom_title=Contribution%20activity" alt="GitHub contribution activity over time" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=sazid63&amp;theme=github_dark" alt="Languages by repository count" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=sazid63&amp;theme=github_dark" alt="Languages by commit count" />
 </p>
 
-<br/>
+<h3>Contribution activity</h3>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sazid63/sazid63/output/github-snake-dark.svg" />
