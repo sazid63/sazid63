@@ -103,19 +103,30 @@ I use forks to develop and test proposed upstream changes. My [Ansible Lint](htt
 
 <div align="center">
 
-<table>
+<table width="100%">
   <tr>
-    <td valign="top" width="50%" align="center"><img src="https://github-stats-extended.vercel.app/api?username=sazid63&show_icons=true&hide_rank=true&bg_color=0D1117&title_color=E6EDF3&text_color=9CA3AF&icon_color=58A6FF&border_color=30363D&cache_seconds=1800" width="415" alt="GitHub statistics: commits, stars, pull requests and issues" /></td>
-    <td valign="top" width="50%" align="center">
-      <strong>Merged upstream</strong><br/>
+    <td valign="top" width="50%">
+      <h3>Public repository activity</h3>
+      ⭐ <strong>80</strong> stars across <a href="https://github.com/sazid63?tab=repositories&amp;q=&amp;type=source">21 public non-fork repositories</a><br/>
+      🔀 <strong><a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3Asazid63&amp;type=pullrequests">98</a></strong> public pull requests<br/>
+      ✅ <strong><a href="https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Asazid63&amp;type=pullrequests">71</a></strong> merged public pull requests<br/>
+      📝 <strong><a href="https://github.com/search?q=is%3Aissue+is%3Apublic+author%3Asazid63&amp;type=issues">2</a></strong> public issues opened
+    </td>
+    <td valign="top" width="50%">
+      <h3>Contribution calendar</h3>
+      🟩 <strong><a href="https://github.com/sazid63#year-link-2026">1,556</a></strong> recorded contributions in the last year<br/>
+      🔥 <strong>3 days</strong> current streak<br/>
+      📈 <strong>16 days</strong> longest streak in the visible calendar<br/><br/>
+      <strong>Selected upstream merges:</strong><br/>
       <a href="https://github.com/docker/docker-agent/pull/5171">Docker Agent</a> &middot;
       <a href="https://github.com/react/yoga/pulls?q=is%3Apr+is%3Amerged+author%3Asazid63">React Yoga</a> &middot;
-      <a href="https://github.com/intel/dokimi/pulls?q=is%3Apr+is%3Amerged+author%3Asazid63">Intel dokimi</a>
-      <br/><br/>
-      <img src="https://streak-stats.demolab.com?user=sazid63&background=0D1117&border=30363D&stroke=30363D&ring=58A6FF&fire=58A6FF&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=58A6FF&sideLabels=9CA3AF&dates=9CA3AF&v=20261222" width="415" alt="GitHub contribution streak" />
+      <a href="https://github.com/intel/dokimi/pulls?q=is%3Apr+is%3Amerged+author%3Asazid63">Intel dokimi</a> &middot;
+      <a href="https://github.com/posit-dev/pointblank/pull/690">Pointblank</a>
     </td>
   </tr>
 </table>
+
+<sub>Verified against GitHub on Dec 22, 2026. Pull requests include contributions to public repositories (including my own), not just upstream work. Calendar counts reflect recorded activity, not its quality.</sub>
 
 <h3>Repository languages</h3>
 <p align="center">
