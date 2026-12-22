@@ -119,7 +119,7 @@ I use forks to develop and test proposed upstream changes. My [Ansible Lint](htt
 
 <h3>Contribution activity</h3>
 <p align="center">
-  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sazid63&amp;theme=github_dark" alt="GitHub contribution activity over time" />
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=sazid63&amp;theme=github-dark&amp;hide_border=true&amp;area=true&amp;custom_title=Contribution%20activity" alt="GitHub contribution activity over time" />
 </p>
 
 <br/>
