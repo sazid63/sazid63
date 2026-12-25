@@ -18,10 +18,10 @@
 
 <h3 align="center">Featured repositories</h3>
 <p align="center">
-  <a href="https://github.com/sazid63/model-intake-scanner"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=sazid63&amp;repo=model-intake-scanner&amp;bg_color=0D1117&amp;title_color=58A6FF&amp;text_color=9CA3AF&amp;icon_color=3FB950&amp;border_color=30363D&amp;cache_seconds=1800" alt="Model Intake Scanner repository card" /></a>
-  <a href="https://github.com/sazid63/restricted-task-agent"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=sazid63&amp;repo=restricted-task-agent&amp;bg_color=0D1117&amp;title_color=58A6FF&amp;text_color=9CA3AF&amp;icon_color=3FB950&amp;border_color=30363D&amp;cache_seconds=1800" alt="Restricted Task Agent repository card" /></a>
-  <a href="https://github.com/sazid63/chatbot-policy-lab"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=sazid63&amp;repo=chatbot-policy-lab&amp;bg_color=0D1117&amp;title_color=58A6FF&amp;text_color=9CA3AF&amp;icon_color=3FB950&amp;border_color=30363D&amp;cache_seconds=1800" alt="Chatbot Policy Lab repository card" /></a>
-  <a href="https://github.com/sazid63/HomeSIEM"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=sazid63&amp;repo=HomeSIEM&amp;bg_color=0D1117&amp;title_color=58A6FF&amp;text_color=9CA3AF&amp;icon_color=3FB950&amp;border_color=30363D&amp;cache_seconds=1800" alt="HomeSIEM demo repository card" /></a>
+  <a href="https://github.com/sazid63/model-intake-scanner"><img width="49%" src="./assets/featured-model-intake-scanner.svg" alt="Model Intake Scanner repository card" /></a>
+  <a href="https://github.com/sazid63/restricted-task-agent"><img width="49%" src="./assets/featured-restricted-task-agent.svg" alt="Restricted Task Agent repository card" /></a>
+  <a href="https://github.com/sazid63/chatbot-policy-lab"><img width="49%" src="./assets/featured-chatbot-policy-lab.svg" alt="Chatbot Policy Lab repository card" /></a>
+  <a href="https://github.com/sazid63/HomeSIEM"><img width="49%" src="./assets/featured-homesiem.svg" alt="HomeSIEM demo repository card" /></a>
 </p>
 
 ## About
