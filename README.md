@@ -18,6 +18,8 @@
 
 <h3 align="center">Featured repositories</h3>
 <p align="center">
+  <a href="https://github.com/sazid63/ViLok"><img width="49%" src="./assets/featured-vilok.svg" alt="ViLok programming language repository card" /></a>
+  <a href="https://github.com/sazid63/ai-security-models"><img width="49%" src="./assets/featured-ai-security-models.svg" alt="Defensive AI security models repository card" /></a>
   <a href="https://github.com/sazid63/model-intake-scanner"><img width="49%" src="./assets/featured-model-intake-scanner.svg" alt="Model Intake Scanner repository card" /></a>
   <a href="https://github.com/sazid63/restricted-task-agent"><img width="49%" src="./assets/featured-restricted-task-agent.svg" alt="Restricted Task Agent repository card" /></a>
   <a href="https://github.com/sazid63/chatbot-policy-lab"><img width="49%" src="./assets/featured-chatbot-policy-lab.svg" alt="Chatbot Policy Lab repository card" /></a>
@@ -26,9 +28,9 @@
 
 ## About
 
-Sajid Hossain builds defensive AI and security tools and makes the results easy for others to reproduce. His recent work focuses on model intake, permissions for AI agents, and keeping verification checks alongside the code. Kalidesk and ArchResidenceBD are his Flagship products.
+Sajid Hossain builds defensive AI and security tools and makes the results easy for others to reproduce. His recent work focuses on model intake, permissions for AI agents, and keeping verification checks alongside the code. ViLok, KaliDesk and ArchResidenceBD are his flagship projects.
 
-**Currently building:** Developing reproducible checks for AI tools that read documents, load model artifacts, or take actions. He documents what the tests cover, what passed, and what remains untested.
+**Currently building:** ViLok, an English-first programming language in Rust for beginners and vibe coders, alongside defensive AI classifiers and reproducible checks for AI agents. He documents what the tests cover, what passed, and what remains untested.
 
 <img src="./assets/terminal.svg" width="100%" alt="Animated terminal showing a short introduction and selected public projects" />
 
@@ -38,6 +40,8 @@ Sajid Hossain builds defensive AI and security tools and makes the results easy 
 
 | Project | What I built | What you can verify |
 | --- | --- | --- |
+| **[ViLok](https://github.com/sazid63/ViLok)** | An English-first, security-minded programming language written in Rust, with a terminal interpreter, checker, examples, WASM playground and experimental editor integration. | [Main snapshot (132 commits)](https://github.com/sazid63/ViLok/commit/eef6a03a5be681fefa075a34aadbb030bd5bdb42); [45 merged PRs across the project](https://github.com/sazid63/ViLok/pulls?q=is%3Apr+is%3Amerged), [Windows, macOS and Linux CI passed](https://github.com/sazid63/ViLok/actions/runs/51880550634). Bounded lists and exact decimals integrated; [six additional experimental syntax PRs](https://github.com/sazid63/ViLok/pulls?q=is%3Apr+is%3Amerged+draft) merged, but syntax decisions and a stable release are still pending. No real file, network or shell access enabled. |
+| **[AI Security Models](https://github.com/sazid63/ai-security-models)** | Two defensive classifiers, model cards, reproducible evaluations and Rust tools for AI text triage and network-flow risk scoring. | [Prompt Injection Detector v3](https://huggingface.co/sazid63/prompt-injection-detector): 87.2% recall on held-out attack emails (text-hash split), 8.9% benign NotInject false positives. [FlowRisk v2](https://huggingface.co/sazid63/flowrisk-ids): 68.3% recall / 1.40% false positives on novel UNSW-NB15 flows in its Argus profile; weak transfer to unseen networks disclosed. [Illustrated research report](https://huggingface.co/sazid63/prompt-injection-detector/blob/main/reports/2026-12-26/research-report.md) separates released models from new experimental results. |
 | **[Chatbot Policy Lab](https://github.com/sazid63/chatbot-policy-lab)** | A FAQ router proposes a public topic; a separate policy decides whether evidence can be read. | [34 tests passed](https://github.com/sazid63/chatbot-policy-lab/actions/runs/50579175990). On [13 held-out synthetic questions](https://github.com/sazid63/chatbot-policy-lab/blob/4049887b78bcae7e3752e28477131afa950c1da3/results/router_evaluation.json), 6 routed correctly and 7 abstained, including 3 valid questions. |
 | **[Model Intake Scanner](https://github.com/sazid63/model-intake-scanner)** | Inspects model artifacts without loading weights or executing model code. | [28 tests passed](https://github.com/sazid63/model-intake-scanner/actions/runs/50579232080). [29 files across 3 pinned Hugging Face revisions](https://github.com/sazid63/model-intake-scanner/blob/e1a6e9348c5065efa0bc8ebb7830bbdbd9c26603/results/hf-artifact-scan-kaggle-v4.json) matched their published hashes in a separate Kaggle run. |
 | **[Restricted Task Agent](https://github.com/sazid63/restricted-task-agent)** | A fixed set of permitted actions with an independent audit checker. | [32 tests passed](https://github.com/sazid63/restricted-task-agent/actions/runs/50579317883). Of [16 typed policy cases](https://github.com/sazid63/restricted-task-agent/blob/81e402e2c2cde60e82944270e979f03319f68e56/evidence/summary.json), 12 were denied and none of those reached the task adapter. |
@@ -78,6 +82,17 @@ Also built: a [Copiale cipher CLI](https://github.com/sazid63/Copiale-Translator
 - **Microsoft · Windows Terminal and WinGet:** [fix stale scrollback rendering](https://github.com/microsoft/terminal/pull/21055) and [add a timeout for stalled downloads](https://github.com/microsoft/winget-cli/pull/6731).
 - **Meta Research · MeshFlow:** [fix topology padding for small meshes](https://github.com/facebookresearch/meshflow/pull/23).
 
+### Hugging Face contributions (open proposals)
+
+Six independently measured or tested changes submitted on Dec 26, 2026:
+
+- **Sentence Transformers:** [revision-pinned SHA-256 integrity manifest for MiniLM](https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/discussions/170) (10 public files verified).
+- **OpenAI Whisper:** [correct Turbo translation guidance](https://huggingface.co/openai/whisper-large-v3-turbo/discussions/94).
+- **Qwen:** [align Qwen3 Embedding tokenizer truncation with its documented context](https://huggingface.co/Qwen/Qwen3-Embedding-0.6B/discussions/67) (synthetic tokenizer regression check).
+- **Center for AI Safety / MMLU:** [document auxiliary training schema and answer encoding](https://huggingface.co/datasets/cais/mmlu/discussions/37).
+- **Hugging Face H4:** [UltraChat split documentation and 515,311-row prompt-ID overlap audit](https://huggingface.co/datasets/HuggingFaceH4/ultrachat_200k/discussions/9).
+- **Hugging Face TB:** [fix Smol Training Playbook stale export selection](https://huggingface.co/spaces/HuggingFaceTB/smol-training-playbook/discussions/17) (4 subprocess tests passed).
+
 ## Forks and work in progress
 
 I use forks to develop and test proposed upstream changes. My [Ansible Lint](https://github.com/sazid63/ansible-lint), [Windows Terminal](https://github.com/sazid63/terminal), and [Docker Agent](https://github.com/sazid63/docker-agent) forks are working copies, not original projects or evidence that a change has shipped upstream.
@@ -105,7 +120,7 @@ I use forks to develop and test proposed upstream changes. My [Ansible Lint](htt
 
 <table>
   <tr>
-    <td valign="top" width="50%" align="center"><a href="https://github.com/sazid63?tab=repositories"><img src="./assets/github-verified-stats.svg" width="415" alt="GitHub statistics: 80 stars, 21 public non-fork repos, 98 public PRs, 71 merged public PRs, 2 public issues" /></a></td>
+    <td valign="top" width="50%" align="center"><a href="https://github.com/sazid63?tab=repositories"><img src="./assets/github-verified-stats.svg" width="415" alt="GitHub statistics: 84 stars, 23 public non-fork repos, 138 public PRs, 109 merged public PRs, 15 public issues" /></a></td>
     <td valign="top" width="50%" align="center">
       <strong>Merged upstream</strong><br/>
       <a href="https://github.com/docker/docker-agent/pull/5171">Docker Agent</a> &middot;
@@ -113,17 +128,17 @@ I use forks to develop and test proposed upstream changes. My [Ansible Lint](htt
       <a href="https://github.com/intel/dokimi/pulls?q=is%3Apr+is%3Amerged+author%3Asazid63">Intel dokimi</a> &middot;
       <a href="https://github.com/posit-dev/pointblank/pull/690">Pointblank</a>
       <br/><br/>
-      <a href="https://github.com/sazid63#year-link-2026"><img src="./assets/github-verified-streak.svg" width="415" alt="GitHub calendar: 1,556 recorded contributions in the past year; current streak 3 days; longest streak 16 days" /></a>
+      <a href="https://github.com/sazid63#year-link-2026"><img src="./assets/github-verified-streak.svg" width="415" alt="GitHub calendar: 1,876 recorded contributions in the past year; current streak 7 days; longest streak 16 days" /></a>
     </td>
   </tr>
 </table>
 
-<sub>Verified Dec 22, 2026 · <a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3Asazid63&amp;type=pullrequests">Public PRs</a> · <a href="https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Asazid63&amp;type=pullrequests">Merged public PRs</a> include personal and upstream repositories.</sub>
+<sub>Verified Dec 26, 2026 · <a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3Asazid63&amp;type=pullrequests">Public PRs</a> · <a href="https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Asazid63&amp;type=pullrequests">Merged public PRs</a> include personal and upstream repositories.</sub>
 
 <h3>Repository languages</h3>
 <p align="center">
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=sazid63&amp;theme=github_dark&amp;v=20261222" alt="Languages by repository count" />
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=sazid63&amp;theme=github_dark&amp;v=20261222" alt="Languages by commit count" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=sazid63&amp;theme=github_dark&amp;v=20261226" alt="Languages by repository count" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=sazid63&amp;theme=github_dark&amp;v=20261226" alt="Languages by commit count" />
 </p>
 
 <h3>Contribution activity</h3>
@@ -138,8 +153,11 @@ I use forks to develop and test proposed upstream changes. My [Ansible Lint](htt
 
 ## Writing
 
-A few recent articles published on Medium and *Towards AI*:
+A few recent publications on Medium, *Towards AI*, Substack and Hugging Face:
 
+- [When security classifiers leave the lab: two models, two hard lessons](https://huggingface.co/sazid63/prompt-injection-detector/blob/main/reports/2026-12-26/research-report.md) (illustrated research report)
+- [My prompt injection detector scored 97%. Then I gave it data it had never seen.](https://sazid63.substack.com/p/my-prompt-injection-detector-scored)
+- [Help me build ViLok: a programming language for people who don't know how to code](https://sazid63.substack.com/p/help-me-build-vilok-a-programming)
 - [Your AI Coding Agent Needs a Security Harness](https://pub.towardsai.net/your-ai-coding-agent-needs-a-security-harness-5d8a6ebf7fad)
 - [October 2026: The Month AI Went Wild](https://pub.towardsai.net/october-2026-the-month-ai-went-wild-and-the-internet-became-the-new-wild-west-304cb7f71383)
 - [Inside Moltbook: What a Social Network for AI Agents Really Tells Us](https://pub.towardsai.net/inside-moltbook-what-a-social-network-for-ai-agents-really-tells-us-00beea633946)
