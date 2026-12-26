@@ -7,7 +7,8 @@
 <a href="https://sazid63.netlify.app">Portfolio</a> &nbsp;·&nbsp;
 <a href="https://www.linkedin.com/in/sajid-hossain-386149236/">LinkedIn</a> &nbsp;·&nbsp;
 <a href="https://medium.com/@sajidhossain04">Medium</a> &nbsp;·&nbsp;
-<a href="https://huggingface.co/sazid63">Hugging Face</a>
+<a href="https://huggingface.co/sazid63">Hugging Face</a> &nbsp;&middot;&nbsp;
+<a href="https://www.kaggle.com/sajidhossain004">Kaggle</a>
 
 </div>
 
@@ -120,7 +121,7 @@ I use forks to develop and test proposed upstream changes. My [Ansible Lint](htt
 
 <table>
   <tr>
-    <td valign="top" width="50%" align="center"><a href="https://github.com/sazid63?tab=repositories"><img src="./assets/github-verified-stats.svg" width="415" alt="GitHub statistics: 84 stars, 23 public non-fork repos, 138 public PRs, 109 merged public PRs, 15 public issues" /></a></td>
+    <td valign="top" width="50%" align="center"><a href="https://github.com/sazid63?tab=repositories"><img src="./assets/github-verified-stats.svg" width="415" alt="GitHub statistics: 86 stars, 23 public non-fork repos, 138 public PRs, 109 merged public PRs, 15 public issues" /></a></td>
     <td valign="top" width="50%" align="center">
       <strong>Merged upstream</strong><br/>
       <a href="https://github.com/docker/docker-agent/pull/5171">Docker Agent</a> &middot;

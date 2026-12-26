@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="400" height="140" viewBox="0 0 400 140" role="img" aria-labelledby="title description">
   <title id="title">ai-security-models</title>
-  <desc id="description">Defensive classifiers and research; Python and Rust tools. Python, 0 stars. Verified from public GitHub repository metadata on 2026-12-26.</desc>
+  <desc id="description">Defensive classifiers and research; Python and Rust tools. Python, 2 stars. Verified from public GitHub repository metadata on 2026-12-26.</desc>
   <rect x="0.5" y="0.5" width="399" height="138.6" rx="4.5" fill="#0D1117" stroke="#30363D"/>
   <g font-family="Segoe UI, Ubuntu, Arial, sans-serif">
     <g transform="translate(25 22)" stroke="#3FB950" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none">
@@ -12,6 +12,6 @@
     <circle cx="30" cy="115" r="6" fill="#3572A5"/>
     <text x="45" y="120" font-size="12" fill="#9CA3AF">Python</text>
     <path transform="translate(92 108)" d="M8 0.9 L10.1 5.3 L15 6 L11.5 9.4 L12.3 14.2 L8 11.9 L3.7 14.2 L4.5 9.4 L1 6 L5.9 5.3 Z" fill="none" stroke="#3FB950" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
-    <text id="stargazers" x="112" y="120" font-size="12" fill="#9CA3AF">0</text>
+    <text id="stargazers" x="112" y="120" font-size="12" fill="#9CA3AF">2</text>
   </g>
 </svg>
