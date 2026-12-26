@@ -121,7 +121,7 @@ I use forks to develop and test proposed upstream changes. My [Ansible Lint](htt
 
 <table>
   <tr>
-    <td valign="top" width="50%" align="center"><a href="https://github.com/sazid63?tab=repositories"><img src="./assets/github-verified-stats.svg" width="415" alt="GitHub statistics: 86 stars, 23 public non-fork repos, 138 public PRs, 109 merged public PRs, 15 public issues" /></a></td>
+    <td valign="top" width="50%" align="center"><a href="https://github.com/sazid63?tab=repositories"><img src="./assets/github-verified-stats.svg" width="415" alt="GitHub statistics: 87 stars, 23 public non-fork repos, 138 public PRs, 109 merged public PRs, 15 public issues" /></a></td>
     <td valign="top" width="50%" align="center">
       <strong>Merged upstream</strong><br/>
       <a href="https://github.com/docker/docker-agent/pull/5171">Docker Agent</a> &middot;
