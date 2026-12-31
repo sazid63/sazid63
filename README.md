@@ -41,7 +41,7 @@ Sajid Hossain builds defensive AI and security tools and makes the results easy 
 
 | Project | What I built | What you can verify |
 | --- | --- | --- |
-| **[ViLok](https://github.com/sazid63/ViLok)** | An English-first, security-minded programming language written in Rust, with a terminal interpreter, checker, examples, WASM playground and experimental editor integration. | [Main snapshot (365 commits)](https://github.com/sazid63/ViLok/commit/1f69977ed31c9bb9c17cc0849c9821dad6e3e4c2); [115 merged PRs across the project](https://github.com/sazid63/ViLok/pulls?q=is%3Apr+is%3Amerged), [Windows, macOS and Linux CI passed](https://github.com/sazid63/ViLok/actions/runs/52360674937). Bounded lists and exact decimals integrated; [six additional experimental syntax PRs](https://github.com/sazid63/ViLok/pulls?q=is%3Apr+is%3Amerged+draft) merged, but syntax decisions and a stable release are still pending. No real file, network or shell access enabled. |
+| **[ViLok](https://github.com/sazid63/ViLok)** | An English-first, security-minded programming language written in Rust, with a terminal interpreter, checker, examples, WASM playground and experimental editor integration. | [Main snapshot (600 commits)](https://github.com/sazid63/ViLok/commit/4e8916d48c463463f9730b929d41477c47092f26); [186 merged PRs across the project](https://github.com/sazid63/ViLok/pulls?q=is%3Apr+is%3Amerged), [Windows, macOS and Linux CI passed](https://github.com/sazid63/ViLok/actions/runs/53021798131). Bounded lists and exact decimals integrated; [six additional experimental syntax PRs](https://github.com/sazid63/ViLok/pulls?q=is%3Apr+is%3Amerged+draft) merged, but syntax decisions and a stable release are still pending. No real file, network or shell access enabled. |
 | **[AI Security Models](https://github.com/sazid63/ai-security-models)** | Two defensive classifiers, model cards, reproducible evaluations and Rust tools for AI text triage and network-flow risk scoring. | [Prompt Injection Detector v3](https://huggingface.co/sazid63/prompt-injection-detector): 87.2% recall on held-out attack emails (text-hash split), 8.9% benign NotInject false positives. [FlowRisk v2](https://huggingface.co/sazid63/flowrisk-ids): 68.3% recall / 1.40% false positives on novel UNSW-NB15 flows in its Argus profile; weak transfer to unseen networks disclosed. [Illustrated research report](https://huggingface.co/sazid63/prompt-injection-detector/blob/main/reports/2026-12-26/research-report.md) separates released models from new experimental results. |
 | **[Chatbot Policy Lab](https://github.com/sazid63/chatbot-policy-lab)** | A FAQ router proposes a public topic; a separate policy decides whether evidence can be read. | [34 tests passed](https://github.com/sazid63/chatbot-policy-lab/actions/runs/50579175990). On [13 held-out synthetic questions](https://github.com/sazid63/chatbot-policy-lab/blob/4049887b78bcae7e3752e28477131afa950c1da3/results/router_evaluation.json), 6 routed correctly and 7 abstained, including 3 valid questions. |
 | **[Model Intake Scanner](https://github.com/sazid63/model-intake-scanner)** | Inspects model artifacts without loading weights or executing model code. | [28 tests passed](https://github.com/sazid63/model-intake-scanner/actions/runs/50579232080). [29 files across 3 pinned Hugging Face revisions](https://github.com/sazid63/model-intake-scanner/blob/e1a6e9348c5065efa0bc8ebb7830bbdbd9c26603/results/hf-artifact-scan-kaggle-v4.json) matched their published hashes in a separate Kaggle run. |
@@ -121,7 +121,7 @@ I use forks to develop and test proposed upstream changes. My [Ansible Lint](htt
 
 <table>
   <tr>
-    <td valign="top" width="50%" align="center"><a href="https://github.com/sazid63?tab=repositories"><img src="./assets/github-verified-stats.svg" width="415" alt="GitHub statistics: 91 stars, 23 public non-fork repos, 170 public PRs, 130 merged public PRs, 102 public issues" /></a></td>
+    <td valign="top" width="50%" align="center"><a href="https://github.com/sazid63?tab=repositories"><img src="./assets/github-verified-stats.svg" width="415" alt="GitHub statistics: 91 stars, 23 public non-fork repos, 195 public PRs, 153 merged public PRs, 158 public issues" /></a></td>
     <td valign="top" width="50%" align="center">
       <strong>Merged upstream</strong><br/>
       <a href="https://github.com/docker/docker-agent/pull/5171">Docker Agent</a> &middot;
@@ -129,17 +129,17 @@ I use forks to develop and test proposed upstream changes. My [Ansible Lint](htt
       <a href="https://github.com/intel/dokimi/pulls?q=is%3Apr+is%3Amerged+author%3Asazid63">Intel dokimi</a> &middot;
       <a href="https://github.com/posit-dev/pointblank/pull/690">Pointblank</a>
       <br/><br/>
-      <a href="https://github.com/sazid63#year-link-2026"><img src="./assets/github-verified-streak.svg" width="415" alt="GitHub calendar: 2,164 recorded contributions in the past year; current streak 10 days; longest streak 16 days" /></a>
+      <a href="https://github.com/sazid63#year-link-2026"><img src="./assets/github-verified-streak.svg" width="415" alt="GitHub calendar: 2,368 recorded contributions in the past year; current streak 13 days; longest streak 16 days" /></a>
     </td>
   </tr>
 </table>
 
-<sub>Verified Dec 29, 2026 · <a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3Asazid63&amp;type=pullrequests">Public PRs</a> · <a href="https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Asazid63&amp;type=pullrequests">Merged public PRs</a> include personal and upstream repositories.</sub>
+<sub>Verified Jan 1, 2027 · <a href="https://github.com/search?q=is%3Apr+is%3Apublic+author%3Asazid63&amp;type=pullrequests">Public PRs</a> · <a href="https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Asazid63&amp;type=pullrequests">Merged public PRs</a> include personal and upstream repositories.</sub>
 
 <h3>Repository languages</h3>
 <p align="center">
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=sazid63&amp;theme=github_dark&amp;v=20261229" alt="Languages by repository count" />
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=sazid63&amp;theme=github_dark&amp;v=20261229" alt="Languages by commit count" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=sazid63&amp;theme=github_dark&amp;v=20270101" alt="Languages by repository count" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=sazid63&amp;theme=github_dark&amp;v=20270101" alt="Languages by commit count" />
 </p>
 
 <h3>Contribution activity</h3>

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="400" height="140" viewBox="0 0 400 140" role="img" aria-labelledby="title description">
   <title id="title">ViLok</title>
-  <desc id="description">English-first Rust programming language; early preview. Rust, 8 stars, 12 forks. Verified from public GitHub repository metadata on 2026-12-29.</desc>
+  <desc id="description">English-first Rust programming language; early preview. Rust, 8 stars, 25 forks. Verified from public GitHub repository metadata on 2027-01-01.</desc>
   <rect x="0.5" y="0.5" width="399" height="138.6" rx="4.5" fill="#0D1117" stroke="#30363D"/>
   <g font-family="Segoe UI, Ubuntu, Arial, sans-serif">
     <g transform="translate(25 22)" stroke="#3FB950" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none">
@@ -19,6 +19,6 @@
       <circle cx="8" cy="13" r="2.2"/>
       <path d="M3 5.2V6.5Q3 8.5 5 8.5H11Q13 8.5 13 6.5V5.2M8 8.5V10.8"/>
     </g>
-    <text id="forks" x="162" y="120" font-size="12" fill="#9CA3AF">12 forks</text>
+    <text id="forks" x="162" y="120" font-size="12" fill="#9CA3AF">25 forks</text>
   </g>
 </svg>
