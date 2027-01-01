@@ -4,7 +4,7 @@
 
 <br/>
 
-<a href="https://sazid63.netlify.app">Portfolio</a> &nbsp;·&nbsp;
+<a href="https://sazid63.pages.dev">Portfolio</a> &nbsp;·&nbsp;
 <a href="https://www.linkedin.com/in/sajid-hossain-386149236/">LinkedIn</a> &nbsp;·&nbsp;
 <a href="https://medium.com/@sajidhossain04">Medium</a> &nbsp;·&nbsp;
 <a href="https://huggingface.co/sazid63">Hugging Face</a> &nbsp;&middot;&nbsp;
@@ -167,7 +167,7 @@ A few recent publications on Medium, *Towards AI*, Substack and Hugging Face:
 
 - **Professional:** [LinkedIn](https://www.linkedin.com/in/sajid-hossain-386149236/)
 - **Writing:** [Medium](https://medium.com/@sajidhossain04), [Substack](https://substack.com/@sazid63)
-- **Portfolio:** [sazid63.netlify.app](https://sazid63.netlify.app)
+- **Portfolio:** [sazid63.pages.dev](https://sazid63.pages.dev)
 - **AI work:** [Hugging Face](https://huggingface.co/sazid63), [Kaggle](https://www.kaggle.com/sajidhossain004)
 
 <sub>Security work is intended for authorized testing, research and education.</sub>
